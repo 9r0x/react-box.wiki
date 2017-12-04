@@ -1,10 +1,10 @@
 # Initial findings
 
-<link to the latest Travis build of your fork>
+https://travis-ci.org/Grox-Ni/react-box
 
-<link to the generated .coafile on https://clbin.com>
+https://clbin.com/0V1NJ
 
-Status: Green or Red
+Status: Red
 
 ## File types
 
@@ -12,15 +12,13 @@ Which file extensions did you enable linting, and which bears were used?
 
 | Ext.  | Bears used
 | ----- | -----------
-| .*    | FilenameBear, InvalidLinkBear, LineCountBear, LineLengthBear, SpaceConsistencyBear
-| .yml  | YAMLLintBear
-| .md   |
-| .rst  |
-| .js   |
-| .css  |
-| .py   |
-| .java |
-| etc   |
+| .svg | XMLBear, LineLengthBear
+| .js    | JSComplexityBear, JSHintBear
+| .html  | BootLintBear, LineLengthBear, HTMLLintBear
+| .json   | JSONFormatBear, LineLengthBear
+| .css  | CSSLintBear
+| .yml | YAMLLintBear, LineLengthBear
+| .md | MarkdownBear, LineLengthBear
 
 Which file types are not supported?
 
