@@ -27,7 +27,6 @@ Which file types are not supported?
 - png
 - sample
 - sol
-- svg
 - ttf
 - txt
 - woff
