@@ -21,8 +21,18 @@ Which file extensions did you enable linting, and which bears were used?
 | .md | MarkdownBear, LineLengthBear
 
 Which file types are not supported?
-
-<file extensions from your first build which coala-quickstart ignored>
+- eot
+- ico
+- idx
+- md
+- png
+- sample
+- sol
+- svg
+- ttf
+- txt
+- woff
+- woff2
 
 Which file types had errors? ...
 
