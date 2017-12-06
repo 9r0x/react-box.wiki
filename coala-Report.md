@@ -51,10 +51,9 @@ Status: Red
 
 Which file types did you succeed to lint (clean)?
 
-- .js
 - .html (omitted as it is auto-generated template)
 - .json (omitted as it is auto-generated)
-- .md (MarkdownBear is too naughty)
+- .md (MarkdownBear is naughty)
 
 Which file types still have errors? ...
 
@@ -62,7 +61,7 @@ Which file types still have errors? ...
 
 Which bears still report errors?
 
-- MarkdownBear
+- ESLintBear
 
 ## Analysis
 
