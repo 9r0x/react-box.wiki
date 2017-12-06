@@ -54,9 +54,11 @@ Which file types did you succeed to lint (clean)?
 - .js
 - .html (omitted as it is auto-generated template)
 - .json (omitted as it is auto-generated)
+- .md (MarkdownBear is too naughty)
 
 Which file types still have errors? ...
-- .md (not set to style)
+
+- .js (bear not functioning correctly atm)
 
 Which bears still report errors?
 
