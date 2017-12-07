@@ -69,5 +69,19 @@ Which bears still report errors?
 coala is effective to lint all types of files, especially in CI
 However, some bears need to improve, such as ESLintBeat needs better manual for installation.
 
+## Additional info about ESLintBear
+
+As `eslint` is called by ESLintBear, we need to make sure `eslint` is installed properly
+
+The problem for me is that I need to lint a React.js project that uses es6-style javascript and `babel` so the `eslint `coming with coala's docker image is outdated.
+
+I solved it by manually ignore global `node_modules` with this command in my `.travis.yml`:
+
+`docker run -ti -v $(pwd):/app -e PATH=PATH=/usr/local/bin:/usr/bin:/bin:/app/node_modules/.bin/ --workdir=/app coala/base coala --ci`
+
+## Additional info about MarkdownBear
+
+The problem for me is that it marks all my README.md as "not set to style", even if I set rules according to its manual
+
 
 
