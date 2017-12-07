@@ -45,7 +45,7 @@ https://travis-ci.org/Grox-Ni/react-box
 
 https://github.com/Grox-Ni/react-box/commit/5aed0d7b6bb230f56c005b7fb432136344e9943a
 
-Status: Red
+Status: Green
 
 ## File types
 
@@ -54,16 +54,20 @@ Which file types did you succeed to lint (clean)?
 - .html (omitted as it is auto-generated template)
 - .json (omitted as it is auto-generated)
 - .md (MarkdownBear is naughty)
+- .yml
 
-Which file types still have errors? ...
+Which file types still have errors?
 
-- .js (bear not functioning correctly atm)
+**None**
 
 Which bears still report errors?
 
-- ESLintBear
+**None**
 
 ## Analysis
 
+coala is effective to lint all types of files, especially in CI
+However, some bears need to improve, such as ESLintBeat needs better manual for installation.
 
-## Error log
+
+
